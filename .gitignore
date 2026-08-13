@@ -1,0 +1,24 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build output
+/build/
+/dist/
+
+# NetBeans project files
+/nbproject/private/
+/nbproject/Makefile-*
+
+# macOS
+.DS_Store
+
+# IDE
+*.iml
+.idea/
+.vscode/
+
+# Logs
+*.log
